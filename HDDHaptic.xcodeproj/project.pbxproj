@@ -1,0 +1,301 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0000000000000000000000C8 /* AutomaticWorkload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000064 /* AutomaticWorkload.swift */; };
+		0000000000000000000000C9 /* SeekPattern.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000065 /* SeekPattern.swift */; };
+		0000000000000000000000CA /* HDDHapticApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000066 /* HDDHapticApp.swift */; };
+		0000000000000000000000CB /* HDDHapticEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000067 /* HDDHapticEngine.swift */; };
+		0000000000000000000000CC /* SeekView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000068 /* SeekView.swift */; };
+		0000000000000000000000CD /* HapticPlayback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000069 /* HapticPlayback.swift */; };
+		0000000000000000000000CE /* SeekSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006A /* SeekSession.swift */; };
+		0000000000000000000000DC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000078 /* Assets.xcassets */; };
+		0000000000000000000000DD /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000079 /* AppIcon.icon */; };
+		0000000000000000000000DE /* Audio in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000007A /* Audio */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000005 /* HDDHaptic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HDDHaptic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000064 /* AutomaticWorkload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutomaticWorkload.swift; sourceTree = "<group>"; };
+		000000000000000000000065 /* SeekPattern.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeekPattern.swift; sourceTree = "<group>"; };
+		000000000000000000000066 /* HDDHapticApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HDDHapticApp.swift; sourceTree = "<group>"; };
+		000000000000000000000067 /* HDDHapticEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HDDHapticEngine.swift; sourceTree = "<group>"; };
+		000000000000000000000068 /* SeekView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeekView.swift; sourceTree = "<group>"; };
+		000000000000000000000069 /* HapticPlayback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticPlayback.swift; sourceTree = "<group>"; };
+		00000000000000000000006A /* SeekSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeekSession.swift; sourceTree = "<group>"; };
+		000000000000000000000078 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000079 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		00000000000000000000007A /* Audio */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Audio; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000003 = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000001E /* HDDHaptic */,
+				000000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000005 /* HDDHaptic.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		00000000000000000000001E /* HDDHaptic */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000066 /* HDDHapticApp.swift */,
+				00000000000000000000001F /* Core */,
+				000000000000000000000020 /* Haptics */,
+				000000000000000000000021 /* Views */,
+				000000000000000000000078 /* Assets.xcassets */,
+				000000000000000000000079 /* AppIcon.icon */,
+				00000000000000000000007A /* Audio */,
+			);
+			path = HDDHaptic;
+			sourceTree = "<group>";
+		};
+		00000000000000000000001F /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000064 /* AutomaticWorkload.swift */,
+				000000000000000000000065 /* SeekPattern.swift */,
+				000000000000000000000069 /* HapticPlayback.swift */,
+				00000000000000000000006A /* SeekSession.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		000000000000000000000020 /* Haptics */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000067 /* HDDHapticEngine.swift */,
+			);
+			path = Haptics;
+			sourceTree = "<group>";
+		};
+		000000000000000000000021 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000068 /* SeekView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000002 /* HDDHaptic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000000B /* Build configuration list for PBXNativeTarget "HDDHaptic" */;
+			buildPhases = (
+				000000000000000000000006 /* Sources */,
+				000000000000000000000007 /* Frameworks */,
+				000000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HDDHaptic;
+			productName = HDDHaptic;
+			productReference = 000000000000000000000005 /* HDDHaptic.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					000000000000000000000002 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+				};
+			};
+			buildConfigurationList = 00000000000000000000000A /* Build configuration list for PBXProject "HDDHaptic" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000003;
+			productRefGroup = 000000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000002 /* HDDHaptic */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0000000000000000000000DC /* Assets.xcassets in Resources */,
+				0000000000000000000000DD /* AppIcon.icon in Resources */,
+				0000000000000000000000DE /* Audio in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0000000000000000000000C8 /* AutomaticWorkload.swift in Sources */,
+				0000000000000000000000C9 /* SeekPattern.swift in Sources */,
+				0000000000000000000000CA /* HDDHapticApp.swift in Sources */,
+				0000000000000000000000CB /* HDDHapticEngine.swift in Sources */,
+				0000000000000000000000CC /* SeekView.swift in Sources */,
+				0000000000000000000000CD /* HapticPlayback.swift in Sources */,
+				0000000000000000000000CE /* SeekSession.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		00000000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S4CN5FHBM5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "HDD Seek";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nedjo.hddhaptic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		00000000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S4CN5FHBM5;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "HDD Seek";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nedjo.hddhaptic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000000A /* Build configuration list for PBXProject "HDDHaptic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000C /* Debug */,
+				00000000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000000B /* Build configuration list for PBXNativeTarget "HDDHaptic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000E /* Debug */,
+				00000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}

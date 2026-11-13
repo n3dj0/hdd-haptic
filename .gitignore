@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+.build-check/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+Dist/
