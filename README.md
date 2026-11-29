@@ -4,7 +4,16 @@
 
 # HDD Seek
 
-A native English re-creation of the supplied HDD haptics app. Built with **Swift 6.4 and SwiftUI**, using Apple's Core Haptics framework, with optional recorded HDD seek audio. No third-party dependencies, runtime network calls, or permissions.
+HDD Seek makes your iPhone feel like a mechanical hard drive. Feel the occasional tap of an idle drive or the rapid chatter of a busy one, and turn on recorded drive clicks to hear each seek. Built with **Swift 6.4 and SwiftUI** using Apple's Core Haptics framework. No third-party dependencies, runtime network calls, or permissions.
+
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/ready.png" width="300" alt="HDD Seek ready to start, with automatic variation on, vibration at 100%, and seek sounds off.">
+  <img src="docs/screenshots/seeking.png" width="300" alt="HDD Seek playing, with manual access frequency near Busy, vibration at 65%, seek sounds on, and a Stop button.">
+</p>
+
+*SwiftUI previews at iPhone Air size. The first shows the default controls. The second shows a busy drive with seek sounds enabled.*
 
 ## Run on your iPhone Air
 
